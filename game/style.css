@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #10131f; }
+body {
+  display: grid; place-items: center; min-height: 100vh;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif; color: #ffe9c4;
+}
+#stage { position: relative; width: min(1280px, 100vw); }
+canvas {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,214,150,.25);
+  cursor: crosshair; background: #1b2340;
+}
+#hint {
+  position: absolute; left: 50%; bottom: -30px; transform: translateX(-50%);
+  font-size: 13px; letter-spacing: .04em; color: #b9c4e8; white-space: nowrap;
+}
